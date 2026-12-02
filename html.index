@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="MI. Móveis — Móveis de madeira feitos com carinho em família. Peças resistentes, alegres e coloridas para sua casa." />
+  <title>MI. Móveis — Móveis de madeira feitos com carinho em família</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&family=Patrick+Hand&display=swap" rel="stylesheet" />
+</head>
+<body>
+  <a href="#conteudo" class="skip-link">Pular para o conteúdo</a>
+
+  <!-- HEADER -->
+  <header class="header">
+    <div class="container header-inner">
+      <a href="#" class="logo" aria-label="MI. Móveis - página inicial">
+        <img src="imagens/logo.png" alt="Logo MI. Móveis" width="140" />
+      </a>
+      <button class="menu-toggle" aria-label="Abrir menu" aria-expanded="false" aria-controls="nav-principal">
+        <span></span><span></span><span></span>
+      </button>
+      <nav id="nav-principal" class="nav">
+        <ul>
+          <li><a href="#sobre">Sobre nós</a></li>
+          <li><a href="#produtos">Produtos</a></li>
+          <li><a href="#galeria">Galeria</a></li>
+          <li><a href="#duvidas">Dúvidas</a></li>
+          <li><a href="#contato" class="btn-nav">Contato</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="conteudo">
+
+    <!-- HERO -->
+    <section class="hero">
+      <div class="container hero-inner">
+        <span class="badge">Empresa familiar · Móveis de madeira</span>
+        <h1>Móveis de madeira feitos com carinho para a sua família</h1>
+        <p>A MI. Móveis é uma empresa familiar do ramo de móveis de madeira. Criamos peças resistentes, alegres e cheias de cor para deixar a casa — e o cantinho das crianças — com mais vida.</p>
+        <div class="hero-actions">
+          <a href="#produtos" class="btn btn-primary">Ver produtos</a>
+          <a href="#contato" class="btn btn-secondary">Falar com a gente</a>
+        </div>
+        <ul class="hero-features">
+          <li>🪵 Empresa familiar</li>
+          <li>🌳 Feitos em madeira</li>
+          <li>🎨 Cores alegres</li>
+          <li>👨‍👩‍👧 Feito em família</li>
+          <li>✨ Madeira de verdade</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- SOBRE -->
+    <section id="sobre" class="sobre">
+      <div class="container">
+        <span class="section-tag">Quem somos</span>
+        <h2>Uma empresa de família, feita de madeira e de carinho</h2>
+        <p class="lead">A MI. Móveis nasceu em família e continua assim: atendimento próximo, conversa franca e atenção a cada detalhe. Aqui, você fala diretamente com quem cuida do seu móvel.</p>
+        <p>Trabalhamos com madeira porque ela é bonita, resistente e pode ser consertada e renovada com o passar dos anos. Já as cores alegres vêm do desejo de deixar cada ambiente mais leve — principalmente os cantinhos das crianças.</p>
+
+        <div class="cards-sobre">
+          <article class="card-sobre">
+            <div class="icon">👨‍👩‍👧</div>
+            <h3>Feito em família</h3>
+            <p>Somos uma empresa familiar: cada cliente é recebido como parte da nossa história.</p>
+          </article>
+          <article class="card-sobre">
+            <div class="icon">🌳</div>
+            <h3>Madeira em primeiro lugar</h3>
+            <p>Móveis pensados para durar, com materiais que envelhecem bem e podem ser renovados.</p>
+          </article>
+          <article class="card-sobre">
+            <div class="icon">🎨</div>
+            <h3>Cor e alegria</h3>
+            <p>Tons suaves e divertidos que dão personalidade ao ambiente sem pesar na decoração.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- PRODUTOS -->
+    <section id="produtos" class="produtos">
+      <div class="container">
+        <span class="section-tag">Nossos móveis</span>
+        <h2>Móveis para cada cantinho da casa</h2>
+        <p>Pesquise pelo nome ou escolha uma categoria. Os modelos abaixo são exemplos: se preferir, criamos o seu sob medida.</p>
+
+        <div class="produtos-controles">
+          <label for="busca" class="sr-only">Buscar produto</label>
+          <input type="search" id="busca" placeholder="Buscar produto..." />
+          <div class="filtros" role="group" aria-label="Filtrar por categoria">
+            <button class="filtro-btn active" data-categoria="todos">Todos</button>
+            <button class="filtro-btn" data-categoria="infantil">Infantil</button>
+            <button class="filtro-btn" data-categoria="quarto">Quarto</button>
+            <button class="filtro-btn" data-categoria="sala">Sala</button>
+            <button class="filtro-btn" data-categoria="jantar">Jantar</button>
+          </div>
+        </div>
+
+        <div id="produtos-grid" class="produtos-grid"></div>
+
+        <p id="sem-resultados" class="sem-resultados" hidden>
+          Nenhum produto encontrado. Tente outra palavra ou volte a mostrar todas as categorias.
+          <button id="limpar-filtros" class="btn-link">Limpar busca e filtros</button>
+        </p>
+      </div>
+    </section>
+
+    <!-- GALERIA -->
+    <section id="galeria" class="galeria">
+      <div class="container">
+        <span class="section-tag">Galeria</span>
+        <h2>Inspirações para a sua casa</h2>
+        <p>Veja como a madeira e as cores podem transformar cada ambiente. Imagens ilustrativas.</p>
+        <div class="galeria-grid">
+          <article class="galeria-item">
+            <div class="galeria-img" style="background: linear-gradient(135deg, #ffd6e0, #c9e4ff);">🛏️</div>
+            <h3>Quarto cheio de cor</h3>
+            <p>Camas, estantes e cantinhos pensados para as crianças.</p>
+          </article>
+          <article class="galeria-item">
+            <div class="galeria-img" style="background: linear-gradient(135deg, #fff4c2, #ffd6a5);">🛋️</div>
+            <h3>Sala acolhedora</h3>
+            <p>Racks, mesas de centro e prateleiras em madeira.</p>
+          </article>
+          <article class="galeria-item">
+            <div class="galeria-img" style="background: linear-gradient(135deg, #d4f0c9, #b8e0d2);">🍽️</div>
+            <h3>Mesa de domingo</h3>
+            <p>Mesas e cadeiras para reunir a família inteira.</p>
+          </article>
+          <article class="galeria-item">
+            <div class="galeria-img" style="background: linear-gradient(135deg, #e0d4f5, #f5d4e0);">🪚</div>
+            <h3>Da madeira ao seu lar</h3>
+            <p>Cuidado em cada etapa, do corte ao acabamento.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- DÚVIDAS (FAQ) -->
+    <section id="duvidas" class="duvidas">
+      <div class="container">
+        <span class="section-tag">Cantinho do conhecimento</span>
+        <h2>Tire suas dúvidas</h2>
+        <p>Toque em um cartão para ler mais.</p>
+
+        <div class="faq-list">
+          <details class="faq-item">
+            <summary>Por que escolher móveis de madeira?</summary>
+            <p>A madeira é um material resistente e, com os cuidados certos, dura muitos anos. Ao contrário de peças descartáveis, um móvel de madeira pode ser lixado, pintado de novo e consertado — por isso acompanha a família por muito tempo.</p>
+            <p>Vale sempre perguntar a origem da madeira e preferir fornecedores com procedência legal ou certificação.</p>
+          </details>
+          <details class="faq-item">
+            <summary>Como cuidar do seu móvel de madeira?</summary>
+            <ul>
+              <li>Limpe com um pano macio levemente úmido e seque em seguida.</li>
+              <li>Evite produtos abrasivos e excesso de água.</li>
+              <li>Mantenha longe de sol direto por muito tempo e de fontes de calor.</li>
+              <li>Use apoios sob objetos quentes, molhados ou pesados.</li>
+            </ul>
+          </details>
+          <details class="faq-item">
+            <summary>Como pedir um orçamento?</summary>
+            <ol>
+              <li>Escolha um modelo ou conte a sua ideia.</li>
+              <li>Envie as medidas do espaço e as cores que você gosta.</li>
+              <li>Receba a proposta com prazo e valores.</li>
+              <li>Aprovou? Combinamos a produção e a entrega.</li>
+            </ol>
+            <p>Use o formulário da seção <a href="#contato">Contato</a>.</p>
+          </details>
+          <details class="faq-item">
+            <summary>Móveis infantis: o que observar?</summary>
+            <ul>
+              <li>Cantos arredondados e superfícies bem lixadas.</li>
+              <li>Estabilidade: o móvel não pode balançar nem tombar com facilidade.</li>
+              <li>Altura adequada ao tamanho e à idade da criança.</li>
+              <li>Informe-se sobre os acabamentos usados e siga a faixa etária indicada pelo fabricante.</li>
+            </ul>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTATO -->
+    <section id="contato" class="contato">
+      <div class="container contato-inner">
+        <div class="contato-texto">
+          <span class="section-tag">Contato</span>
+          <h2>Vamos conversar sobre o seu móvel?</h2>
+          <p>Preencha o formulário e responderemos o quanto antes. Campos com <strong>*</strong> são obrigatórios.</p>
+
+          <address class="contato-info">
+            <div><strong>📞 Telefone / WhatsApp</strong><br>(00) 00000-0000</div>
+            <div><strong>✉️ E-mail</strong><br>contato@seudominio.com.br</div>
+            <div><strong>📍 Endereço</strong><br>Rua Exemplo, 123 — Sua Cidade/UF</div>
+            <div><strong>🕐 Horário</strong><br>Segunda a sexta, das 8h às 18h</div>
+          </address>
+        </div>
+
+        <form id="form-contato" class="form-contato" novalidate>
+          <div class="campo">
+            <label for="nome">Nome *</label>
+            <input type="text" id="nome" name="nome" required />
+          </div>
+          <div class="campo">
+            <label for="email">E-mail *</label>
+            <input type="email" id="email" name="email" required />
+          </div>
+          <div class="campo">
+            <label for="telefone">Telefone (opcional)</label>
+            <input type="tel" id="telefone" name="telefone" />
+          </div>
+          <div class="campo">
+            <label for="assunto">Assunto *</label>
+            <select id="assunto" name="assunto" required>
+              <option value="">Selecione…</option>
+              <option value="orcamento">Pedir orçamento</option>
+              <option value="sob-medida">Móvel sob medida</option>
+              <option value="duvida">Tirar uma dúvida</option>
+              <option value="outro">Outro assunto</option>
+            </select>
+          </div>
+          <div class="campo">
+            <label for="mensagem">Mensagem *</label>
+            <textarea id="mensagem" name="mensagem" rows="5" required></textarea>
+          </div>
+          <div class="campo checkbox">
+            <input type="checkbox" id="consentimento" name="consentimento" required />
+            <label for="consentimento">Concordo em compartilhar meus dados para que a MI. Móveis entre em contato comigo. *</label>
+          </div>
+          <button type="submit" class="btn btn-primary">Enviar mensagem</button>
+        </form>
+
+        <div id="mensagem-sucesso" class="mensagem-sucesso" hidden>
+          <h3>✨ Mensagem enviada!</h3>
+          <p>Obrigado, <span id="nome-usuario"></span>! Recebemos o seu contato e responderemos em breve.</p>
+          <p class="aviso">Modo demonstração: nenhum dado foi enviado para um servidor.</p>
+          <button id="nova-mensagem" class="btn btn-secondary">Enviar outra mensagem</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-col">
+        <strong>MI. Móveis</strong>
+        <p>Empresa familiar do ramo de móveis de madeira. Peças resistentes, alegres e feitas com carinho para a sua casa.</p>
+      </div>
+      <div class="footer-col">
+        <strong>Navegação</strong>
+        <ul>
+          <li><a href="#sobre">Sobre nós</a></li>
+          <li><a href="#produtos">Produtos</a></li>
+          <li><a href="#galeria">Galeria</a></li>
+          <li><a href="#duvidas">Dúvidas</a></li>
+          <li><a href="#contato">Contato</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <strong>Fale conosco</strong>
+        <p>(00) 00000-0000<br>contato@seudominio.com.br</p>
+      </div>
+      <div class="footer-col">
+        <strong>Opções de acessibilidade</strong>
+        <button id="btn-alto-contraste" class="btn-link">Alto contraste</button>
+        <button id="btn-aumentar-fonte" class="btn-link">Aumentar fonte</button>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2026 MI. Móveis. Todos os direitos reservados. Projeto da disciplina Desenvolvimento de Interfaces.</p>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
